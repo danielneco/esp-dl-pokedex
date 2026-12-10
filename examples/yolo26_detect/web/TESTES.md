@@ -29,8 +29,8 @@ Não precisa instalar nenhuma biblioteca.
    - Windows/macOS: baixe em https://nodejs.org
 2. Baixe o repositório e entre na pasta dos testes:
    ```bash
-   git clone -b pokeesp https://github.com/SEU_USUARIO/esp-dl.git
-   cd esp-dl/examples/yolo26_detect/web
+   git clone https://github.com/danielneco/esp-dl-pokedex.git
+   cd esp-dl-pokedex/examples/yolo26_detect/web
    ```
 3. Rode os testes:
    ```bash
