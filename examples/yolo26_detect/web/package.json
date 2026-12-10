@@ -1,0 +1,9 @@
+{
+  "name": "pokeesp-web",
+  "version": "1.0.0",
+  "description": "Testes unitários da lógica da interface web da PokéEsp",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
